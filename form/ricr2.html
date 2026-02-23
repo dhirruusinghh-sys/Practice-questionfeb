@@ -6,23 +6,55 @@
     <title>Document</title>
   </head>
   <body>
-    <div>
-      <div>
-        <h2>RICR INSTITUTE</h2>
-        <br />
-        <label for="name">Name</label>
-        <input type="text" name="name" id="name" /><br />
-      </div>
+    <table border="1">
+      <thead>
+        <tr>
+          <th row="2">Device</th>
+          <th>Brand</th>
+          <th colspan="2">Specifaction</th>
+        </tr>
+        <tr>
+          <td rowspan="3">Smart Phone</td>
+          <td rowspan="3">Apple</td>
+          <th>Model</th>
+          <th>Storage</th>
+        </tr>
+        <tr>
+          <td>iphone SE</td>
+          <td>256 GB</td>
+        </tr>
+        <tr>
+          <td>iphone 12 Pro</td>
+          <td>128GB</td>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <hr />
 
-      <div>
-        <label for="branch">Branch</label><br />
-        <input type="text" name="branch" id="branch" />
-      </div>
-
-      <span>
-        <label for="">Year</label><br />
-        <input type="text" />
-      </span>
-    </div>
+    <table border="1">
+      <tr>
+        <td rowspan="2">Table 1</td>
+        <td>
+          <table border="1">
+            <tr>
+              <td>Table 2</td>
+              <td>Table 2</td>
+            </tr>
+            <tr>
+              <td>Table 2</td>
+              <td>Table 2</td>
+            </tr>
+            <tr>
+              <td>Table 1</td>
+            </tr>
+            <tr>
+              <td>Table 1</td>
+              <td>Table 1</td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
   </body>
 </html>
